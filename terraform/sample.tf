@@ -24,7 +24,6 @@ locals{
 
 
 
-
 resource "aws_instance" "myec2" {
     ami= ami-0ad73b3de6a14fc1b
     instance_type= "t3.micro"
