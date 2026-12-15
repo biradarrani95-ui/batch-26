@@ -28,8 +28,6 @@ locals{
 resource "aws_instance" "myec2" {
     ami= ami-0ad73b3de6a14fc1b
     instance_type= "t3.micro"
-    key_pair="rani-key"
-    security_group= ["sg-02dec192a68c1a189"]
     tags= {
         name="myec2instance"
         name="rani"
