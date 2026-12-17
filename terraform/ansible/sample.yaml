@@ -1,0 +1,9 @@
+ - name: my first playbook
+   hosts: all
+   task:
+      - name: print a message
+        debug:
+          msg: "hello world"
+      - name: animal
+        debug:
+          msg: "tiger"
