@@ -1,9 +1,12 @@
- - name: my first playbook
-   hosts: all
-   task:
-      - name: print a message
-        debug:
-          msg: "hello world"
-      - name: animal
-        debug:
-          msg: "tiger"
+- name: my first playbook
+  hosts: localhost
+  connection: local
+
+  tasks:
+    - name: print a message
+      debug:
+        msg: "hello world"
+
+    - name: animal
+      debug:
+        msg: "tiger"
